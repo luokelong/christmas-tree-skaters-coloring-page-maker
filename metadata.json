@@ -1,0 +1,8 @@
+{
+  "name": "Christmas Tree & Skaters Coloring Page Maker",
+  "description": "Customize skaters, tree decor, scenery, line weight & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
